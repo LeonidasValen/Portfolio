@@ -4,10 +4,10 @@
         "href": "https://ubidec.dsdesarrollo.com.ar/",
         "thumbnail": "./img/ubined.png",
         "skills": [
-            "HTML",
-            "CSS",
-            "JavaScript",
-            "PHP",
+            "ReactJS",
+            "NodeJS",
+            "TypeScript",
+            "Express",
             "MySQL"
         ],
         "title": "Ubined",
@@ -29,7 +29,7 @@
         ],
         "title": "Cocteleria",
         "desc": {
-            "Español": "Este una pagina de cocteleria que voy aprendinedo en un cuso. en esta pagina subo todos los cocteles que voy aprendiendo incluso con las recetas de los cocteles.",
+            "Español": "Este una pagina de cocteleria que voy aprendinedo en un curso. En esta pagina subo todos los cocteles que voy aprendiendo incluso con las recetas de los cocteles.",
             "English": "This is a cocktail page that I’m developing as I learn in a course. On this page, I upload all the cocktails I’m learning, including the recipes for each one."
         }
     },
