@@ -71,11 +71,11 @@ export function Skills(){
           "ani": 7
         },
         {
-          "icon": "icons/vitejs.png",
-          "lenguaje": "ViteJS",
-          "color": "#b440fe",
+          "icon": "icons/python.png",
+          "lenguaje": "Python",
+          "color": "#009688",
           "ani": 6
-        },
+        }
       ]
       
 
