@@ -12,7 +12,7 @@ export function Footer() {
         <footer className='footer' id='footer'>
             <div className="footer-content">
                 <div className='footerGrid'>
-                    <h1>Leonidas</h1>
+                    <h1>Leonel Valenzuela</h1>
                     <p className='fCopy'>{copyrightText[language]}</p>
                 </div>
                 <div className='footerGrid'>

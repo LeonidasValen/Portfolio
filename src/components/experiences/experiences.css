@@ -27,6 +27,11 @@
     /* animation: movedown 0.3s linear forwards; */
 }
 
+.title-time h3{
+    font-size: 1rem;
+    margin: 2px 0px 4px 0;
+}
+
 /* .row::before{
     content: '';
     position: absolute;
@@ -50,9 +55,7 @@
     border-radius: 50%;
 } */
 
-.title-time{
-    margin-bottom: 1.2rem;
-}
+
 
 .circle{
     background: #d386ff;
@@ -95,10 +98,16 @@
 }*/
 
 .title-time span{
-    font-size: 1.2rem;
+    font-size: 1rem;
     color: var(--purple);
     font-weight: 600;
 }
+
+.title-time{
+    margin-bottom: 1.28rem;
+}
+
 .title-time p{
     color: var(--grayFont);
+    font-size: 15px;
 }

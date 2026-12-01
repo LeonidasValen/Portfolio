@@ -36,7 +36,7 @@ export function Navbar({ toggleDarkMode, darkMode }) {
         <nav className="nav-menu">
             <header className="menu-container">
                 <div className="profile">
-                    <div className="img-profile"><img src="./img/leo.jpg" alt="" /></div>
+                    <div className="img-profile"><img src="./img/leopf.jpg" alt="" /></div>
                     <div className="info-profile">
                         <span>Leonel Valenzuela</span>
                         <p>Fullstack developer</p>

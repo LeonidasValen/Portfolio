@@ -19,7 +19,7 @@ export function Experiences(){
 
     return(
         <section className='experiences' id='experiences'>
-            <h1>{title[language]}</h1>
+            <h1 className='title-section'>{title[language]}</h1>
             <div className='experiences-content' ref={ref}>
 
             <motion.div className="time-line" 
@@ -69,7 +69,8 @@ export function Experiences(){
                             initial="hidden"
                             animate={isInview ? "visible" : "hidden"}
                         >
-                          <span>{exp.title[language]}</span>
+                          <span>{exp.date}</span>
+                          <h3>{exp.title[language]}</h3>
                           <p>{exp.desc[language]}</p>
                         </motion.div>
                     </div>

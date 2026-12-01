@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import { BrowserRouter as Router, Route, Routes} from 'react-router-dom';
+import { BrowserRouter as Router, Route, Routes } from 'react-router-dom';
 import { Navbar } from './components/navbar/navbar';
 import { Home } from "./components/home/home";
 import { Skills } from "./components/skills/skills";
@@ -20,30 +20,32 @@ function App() {
 
   //si hay un cambio en el sistema de modo actualiza su modo
   useEffect(() => {
-      const mediaQuery = window.matchMedia('(prefers-color-scheme: dark)');
-      const handleChange = (e) => setDarkMode(e.matches);
-      mediaQuery.addListener(handleChange);
-      return () => mediaQuery.removeListener(handleChange);
+    const mediaQuery = window.matchMedia('(prefers-color-scheme: dark)');
+    const handleChange = (e) => setDarkMode(e.matches);
+    mediaQuery.addListener(handleChange);
+    return () => mediaQuery.removeListener(handleChange);
   }, []);
 
   //alterna los modos y lo alamacena
   const toggleDarkMode = () => {
-      const newMode = !darkMode;
-      setDarkMode(newMode);
-      localStorage.setItem('darkMode', JSON.stringify(newMode));
+    const newMode = !darkMode;
+    setDarkMode(newMode);
+    localStorage.setItem('darkMode', JSON.stringify(newMode));
   };
 
 
   return (
-    <Router>
+    <Router future={{ v7_relativeSplatPath: true, v7_startTransition: true }}>
       <div className={`app ${darkMode ? 'dark-mode' : ''}`}>
         <LanguageProvider>
-          <Navbar toggleDarkMode={toggleDarkMode} darkMode={darkMode}/>
-          <Home/>
-          <Skills/>
-          <Proyects/>
-          <Experiences/>
-          <Footer/>
+          <Navbar toggleDarkMode={toggleDarkMode} darkMode={darkMode} />
+          <main className="body-content">
+            <Home />
+            <Skills />
+            <Proyects />
+            <Experiences />
+          </main>
+          <Footer />
         </LanguageProvider>
       </div>
     </Router>

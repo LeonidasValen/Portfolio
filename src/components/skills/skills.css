@@ -7,9 +7,7 @@
     margin-bottom: 2rem;
 }
 
-.lenguaje h1{
-    margin-bottom: 1rem;
-}
+
 
 .lenguaje-content{
     /* display: flex;
@@ -20,7 +18,7 @@
     grid-template-columns: repeat(11, 1fr);
     justify-content: space-between;
     height: 90px; 
-    gap: 12px;
+    gap: 14px;
 }
 
 .lenguaje-icon{

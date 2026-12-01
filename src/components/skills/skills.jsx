@@ -2,8 +2,8 @@ import { useLanguage } from '../../context/languageContext';
 import './skills.css'
 
 const title = {
-  Español: "Lenguajes y tecnología",
-  English: "Skills ​​and technology"
+  Español: "Lenguajes y tecnologías",
+  English: "Skills ​​and technologys"
 };
 
 export function Skills(){
@@ -82,7 +82,7 @@ export function Skills(){
     return(
         <section className="lenguaje">
 
-            <h1>{title[language]}</h1>
+            <h1 className='title-section'>{title[language]}</h1>
             
             <div className="lenguaje-content">
                 {skills.map((tech, index) => (

@@ -12,9 +12,11 @@
         ],
         "title": "Ubined",
         "desc": {
-            "Español": "¿Qué es Ubined? Es una página informativa que proporciona información a las personas sobre institutos educativos, como la ubicación, información...",
+            "Español": "Directorio web de instituciones educativas: busca y filtra escuelas por ubicación y datos, con información, contactos y fotos. Creado con la mini-empresa UBIDEC y aprobado por un jurado de universidades.",
             "English": "What is Ubined? It is an informative page that provides information to people about educational institutes, such as location, information..."
-        }
+        },
+        "estado": "En desarrollo",
+        "colorEstado": "des"
     },
     {
         "id": "pro2",
@@ -29,13 +31,16 @@
         ],
         "title": "Cocteleria",
         "desc": {
-            "Español": "Este una pagina de cocteleria que voy aprendinedo en un curso. En esta pagina subo todos los cocteles que voy aprendiendo incluso con las recetas de los cocteles.",
+            "Español": "Sitio donde publico los cocteles que uso para recuerdar las recetas. Desplegado en Vercel.",
             "English": "This is a cocktail page that I’m developing as I learn in a course. On this page, I upload all the cocktails I’m learning, including the recipes for each one."
-        }
+        },
+        "estado": "Públicado",
+        "colorEstado": "ok"
     },
     {
         "id": "pro3",
         "href": "https://leonidasvalen.github.io/crud-reactjs/",
+        "repositorio": "https://github.com/LeonidasValen/crud-reactjs",
         "thumbnail": "./img/crud.png",
         "skills": [
             "ReactJS",
@@ -44,13 +49,16 @@
         ],
         "title": "CRUD",
         "desc": {
-            "Español": "El proyecto CRUD, desarrollado con React y manejo de API, aún no está del todo terminado pronto habra modificaciones.",
+            "Español": "El proyecto de representación de como hago diseños de tablas CRUD.",
             "English": "The CRUD project, developed with React and API handling, is not yet fully completed so there will be modifications."
-        }
+        },
+        "estado": "Terminado",
+        "colorEstado": "ok"
     },
     {
         "id": "pro4",
-        "href": "https://github.com/LeonidasValen/proyecto-utn-blog",
+        "href": "proyecto-utn-seven.vercel.app",
+        "repositorio": "https://github.com/LeonidasValen/proyecto-utn-blog",
         "thumbnail": "./img/blog.png",
         "skills": [
             "ReactJS",
@@ -63,7 +71,9 @@
         "desc": {
             "Español": "Un blog con registro de usuarios donde puede comentar, dar opiniones y noticias. Esta pagina es de código abierto incorporado con cookies y JWT",
             "English": "A blog with user registration where users can comment, give opinions, and read news. This website is open-source and incorporates cookies and JWT."
-        }
+        },
+        "estado": "Terminado",
+        "colorEstado": "ok"
     },
     {
         "id": "pro5",
@@ -78,11 +88,14 @@
         "desc": {
             "Español": "Este es un concepto de la página de la escuela técnica todavía sigue en desarrollo y estoy guiando a los alumnos de la escuela a terminarlo.",
             "English": "This is a concept for the technical school's website. It's still under development, and I'm guiding the school's students to finish it."
-        }
+        },
+        "estado": "Fuera del desarrollo",
+        "colorEstado": "des"
     },
     {
         "id": "pro6",
-        "href": "https://github.com/LeonidasValen/Bookig_proyect",
+
+        "repositorio": "https://github.com/LeonidasValen/Bookig_proyect",
         "thumbnail": "./img/booking.png",
         "skills": [
             "ReactJS",
@@ -94,6 +107,8 @@
         "desc": {
             "Español": "Este es un proyecto personal de crear la pagina web de booking permitiendo el registro, inicio de sesión de usuarios, registrar hoteles y por hacer reservaciones. esta pagina es de código abierto.",
             "English": "This is a personal project to create a booking website that allows user registration, login, hotel registration, and making reservations. This website is open-source."
-        }
+        },
+        "estado": "Prototipo",
+        "colorEstado": "des"
     }
 ]
