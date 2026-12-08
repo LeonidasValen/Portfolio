@@ -25,14 +25,16 @@
     --hover:rgb(230 215 255);
 }
 .app.dark-mode{
-    --bgcl: #100e17;
+    /* --bgcl: #100e17; */
+    --bgcl: #0a0914;
     --colorFont: #fff;
     --grayFont: #cacaca;
     --grayPost: 	rgb(192, 189, 201);
     --black-white: #000;
     --violet: #2f2259;
     --purple: #c055ff ;
-    --box: rgb(27, 23, 41);
+    /* --box: rgb(27, 23, 41); */
+    --box: #140f27;
     --hover: #2a233f;
 }
 

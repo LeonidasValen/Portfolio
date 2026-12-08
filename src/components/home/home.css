@@ -1,16 +1,16 @@
-.banner{
+.banner {
     max-width: 1200px;
     margin: auto;
     padding: 1rem 0;
 }
 
-.banner-content{
+.banner-content {
     display: flex;
     justify-content: space-between;
     margin: 0 12px;
 }
 
-.banner-content .text-info{
+.banner-content .text-info {
     display: flex;
     justify-content: center;
     flex-direction: column;
@@ -18,52 +18,59 @@
     gap: 16px;
 }
 
-.banner-content .text-info span{
-    font-size: clamp(30px, 2.5rem, 3rem) ;
+.banner-content .text-info span {
+    font-size: clamp(30px, 2.5rem, 3rem);
 }
 
-.banner-content .text-info .tittle-info  span:nth-child(2){
+.banner-content .text-info .tittle-info span:nth-child(2) {
     /* color: var(--purple); */
-    background: linear-gradient(90deg,#a855f7,#e879f9);
-    background-color: linear-gradient(90deg, #a855f7);
+    background: linear-gradient(90deg, #B34AFF 0%, #914BFF 50%, #5048d3 100%);
+    /* background: linear-gradient(90deg,#a855f7,#e879f9); */
     background-clip: text;
     color: transparent;
 }
 
-.banner-content .text-info p{
+.banner-content .text-info p {
     font-size: 18px;
     color: var(--grayFont);
 }
 
-.banner-content .banner-img{
+.banner-content .banner-img {
     border-radius: 50%;
     display: flex;
     justify-content: center;
     align-items: center;
 }
-.banner-content .banner-img img{
+
+.banner-content .banner-img img {
     height: 350px;
     width: 350px;
     aspect-ratio: 1/1;
     border-radius: 50%;
     object-fit: cover;
     background: #b2b1e9;
-    box-shadow: 0 3px 8px rgba(0,0,0,.24);
+    box-shadow: 0 3px 8px rgba(0, 0, 0, .24);
 }
 
-.banner-content .text-info .btn-info-content{
+.banner-content .text-info .btn-info-content {
     display: flex;
     justify-content: flex-start;
     align-items: center;
 }
-.text-info .btn-info-content .btn-bg{
+
+.text-info .btn-info-content .btn-bg {
     position: relative;
-    background-image: linear-gradient(to right, #ff43ae, #7c61ff);
+    /* background-image: linear-gradient(to right, #ff43ae, #7c61ff); */
+    background: linear-gradient(110deg,
+            #A32BFF 0%,
+            #713BFF 55%,
+            #493CFF 100%);
     padding: 2px;
     border-radius: 6px;
     margin-right: 10px;
 }
- .btn-info-content .btn-bg button{
+
+.btn-info-content .btn-bg button {
     position: relative;
     background: var(--bgcl);
     display: flex;
@@ -76,12 +83,20 @@
     color: var(--colorFont);
     cursor: pointer;
     z-index: 10;
+    font-family: "Space Grotesk", sans-serif;
 }
-.btn-info-content .btn-bg button svg{
+
+.btn-info-content .btn-bg .btn-cv {
+    background: transparent !important;
+    font-weight: 600;
+}
+
+.btn-info-content .btn-bg button svg {
     width: 20px;
     height: 20px;
     margin-right: 5px;
 }
+
 .btn-info-content .btn-bg:after {
     content: "";
     position: absolute;
@@ -89,31 +104,48 @@
     left: 0;
     height: 100%;
     width: 100%;
-    background: linear-gradient(to right, #ff43ae, #7c61ff);
+    background: linear-gradient(110deg,
+            #A32BFF 0%,
+            #713BFF 55%,
+            #493CFF 100%);
+    /* background: linear-gradient(to right, #ff43ae, #7c61ff); */
     border-radius: 6px;
     transform: scale(1);
     z-index: 1;
     filter: blur(0);
     transition: .3s;
 }
-.btn-info-content .btn-bg:hover::after{
+
+.btn-info-content .btn-bg:hover::after {
     filter: blur(5px);
 }
 
-@media screen and (max-width: 940px){
-    .banner-content{
+@media screen and (max-width: 940px) {
+    .banner-content {
         flex-direction: column-reverse;
         align-items: center;
     }
-    .banner-content .text-info{
+
+    .banner-content .text-info {
         align-items: center;
         text-align: center;
     }
-    .banner-content .banner-img{
+
+    .banner-content .banner-img {
         margin-bottom: 1rem;
     }
-    .banner-content .banner-img img{
+
+    .banner-content .banner-img img {
         height: 280px;
         width: 280px;
+    }
+}
+
+@media screen and (max-width: 700px) {
+    .banner-content .text-info span{
+        font-size: clamp(20px, 1.7rem, 2.5rem);
+    }
+    .banner-content .text-info p {
+       font-size: 16px;
     }
 }
