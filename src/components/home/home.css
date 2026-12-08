@@ -142,10 +142,11 @@
 }
 
 @media screen and (max-width: 700px) {
-    .banner-content .text-info span{
+    .banner-content .text-info span {
         font-size: clamp(20px, 1.7rem, 2.5rem);
     }
+
     .banner-content .text-info p {
-       font-size: 16px;
+        font-size: 16px;
     }
 }
